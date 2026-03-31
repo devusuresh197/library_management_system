@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(190, 138, 61, 0.24), transparent 30%),
+    linear-gradient(180deg, #f9f5ec 0%, #f2ede2 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.hero-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(130deg, rgba(22, 50, 79, 0.96), rgba(32, 88, 118, 0.88)),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1600&q=80")
+      center/cover;
+  color: #fff;
+}
+
+.page-shell {
+  flex-grow: 1;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.sidebar-shell {
+  height: 100%;
+  padding: 24px 18px;
+  background: linear-gradient(180deg, #fff8ee 0%, #f0eadf 100%);
+}
